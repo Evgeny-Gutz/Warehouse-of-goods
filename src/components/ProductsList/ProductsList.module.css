@@ -1,0 +1,52 @@
+.table {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: black;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+    > li {
+        box-sizing: border-box;
+        padding: 10px;
+        background-color: rgb(23, 89, 89);
+        border-radius: 10px;
+        text-align: left;
+        width: calc((100% - 4 * 15px) / 5);
+        cursor: pointer;
+    }
+
+    > li:hover {
+        background-color: rgb(35, 120, 120);;
+    }
+}
+
+.card {
+   display: flex;
+   flex-direction: column;
+
+    > p {
+        text-align: center;
+        font-size: 24px;
+        color: rgb(21, 24, 24);
+    }
+}
+
+.cardDescription {
+    display: flex;
+    color: #fff;
+}
+
+.leftSide {
+    text-align: right;
+    padding-right: 10px;
+    flex: 1;
+}
+
+.rightSide {
+    text-align: left;
+    padding-left: 10px;
+    flex: 1;
+    border-left: 1px solid black;
+}

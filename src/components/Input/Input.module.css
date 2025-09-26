@@ -1,0 +1,19 @@
+.inputWrap {
+    display: flex;
+    flex-direction: column;
+
+    > label {
+        padding-left: 5px;
+        padding-bottom: 5px;
+    }
+}
+
+
+.input {
+    padding: 24px 16px;
+    line-height: 16px;
+    border-radius: 12px;
+    color: #EBEEF5;
+    background-color: #0000001A;
+    border: 1px solid #323B54;
+}
